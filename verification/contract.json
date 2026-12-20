@@ -2,7 +2,7 @@
   "scope": "终端字符曲线图行坐标映射器，将数值按值域线性投影到字符画布行号，常数列居中显示并拒绝退化画布。",
   "domain": "数据值、值域上下界与字符画布高度共 48 组曲线投影验证。",
   "mutant": [
-    "    if min_v == max_v {",
-    "    if false {"
+    "    let row = (height - 1) - from_bottom;",
+    "    let row = from_bottom;"
   ]
 }

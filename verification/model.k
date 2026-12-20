@@ -16,8 +16,10 @@ fn main() {
                 let v = if v_i == 0 { -5 } else if v_i == 1 { 5 } else if v_i == 2 { 50 } else { 150 };
                 let exp = h > 0 && mx >= mn;
                 let r = terminal_plot::plot_series(v, mn, mx, h);
+                let cl = if v < mn { mn } else if v > mx { mx } else { v };
+                let er = if !exp { 0 } else if mn == mx { (h - 1) / 2 } else { (h - 1) - ((cl - mn) * (h - 1)) / (mx - mn) };
                 let post = if exp {
-                    r.rc == 0 && r.row >= 0 && r.row < h && (mn != mx || r.row == (h - 1) / 2)
+                    r.rc == 0 && r.row == er && r.row >= 0 && r.row < h
                 } else {
                     r.rc > 0 && r.row == 0
                 };

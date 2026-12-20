@@ -1,7 +1,7 @@
 namespace terminal_plot;
 
 import std;
-import .internal.core;
+import .internal.terminal_plot_core;
 
 struct PlotPoint {
     ok:  bool = false,
@@ -27,7 +27,7 @@ fn plot_series(val: i64, min_v: i64, max_v: i64, height: i64) -> PlotPoint {
     if min_v == max_v {
         return PlotPoint { ok: true, rc: 0, row: (height - 1) / 2 };
     }
-    let clamped = core::clamp_i64(val, min_v, max_v);
+    let clamped = terminal_plot_core::clamp_i64(val, min_v, max_v);
     let span = max_v - min_v;
     let from_bottom = ((clamped - min_v) * (height - 1)) / span;
     let row = (height - 1) - from_bottom;

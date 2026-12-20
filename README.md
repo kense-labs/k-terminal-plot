@@ -1,6 +1,6 @@
 # k-terminal-plot
 
-K1256 · 字符曲线图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1256 · 字符曲线图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 终端字符曲线图行坐标映射器，将数值按值域线性投影到字符画布行号，常数列居中显示并拒绝退化画布。
 
@@ -11,7 +11,7 @@ K1256 · 字符曲线图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import terminal_plot;`：
 
 ```sh
-k add kense-labs/k-terminal-plot --version "^0.1.0"
+k add kense-labs/k-terminal-plot --version "^0.1.1"
 k lock
 k audit
 ```
